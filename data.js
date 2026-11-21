@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "9 November 2026 at 14:38";
+const LAST_UPDATED = "21 November 2026 at 13:51";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -56,7 +56,7 @@ const PLAYERS = [
   { name: "Brendan Aaronson",      club: "LEE", goals: 0, out: false },
   { name: "Alexis Mac Allister",   club: "LIV", goals: 1, out: false },
   { name: "Ethan Ampadu",          club: "LEE", goals: 0, out: false },
-  { name: "Elliott Anderson",      club: "MCI", goals: 0, out: false },
+  { name: "Elliott Anderson",      club: "MCI", goals: 1, out: false },
   { name: "Taiwo Awoniyi",         club: "COV", goals: 1, out: false },
   { name: "Kevin Schade",          club: "BRE", goals: 3, out: false },
   { name: "Yasin Ayari",           club: "BHA", goals: 3, out: false },
