@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "21 November 2026 at 13:51";
+const LAST_UPDATED = "22 November 2026 at 13:44";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -53,14 +53,14 @@ const CLUBS = {
 
 // PLAYERS — edit goals here. "club" is the 3-letter code from CLUBS above.
 const PLAYERS = [
-  { name: "Brendan Aaronson",      club: "LEE", goals: 0, out: false },
+  { name: "Brendan Aaronson",      club: "LEE", goals: 1, out: false },
   { name: "Alexis Mac Allister",   club: "LIV", goals: 1, out: false },
   { name: "Ethan Ampadu",          club: "LEE", goals: 0, out: false },
   { name: "Elliott Anderson",      club: "MCI", goals: 1, out: false },
-  { name: "Taiwo Awoniyi",         club: "COV", goals: 1, out: false },
+  { name: "Taiwo Awoniyi",         club: "COV", goals: 2, out: false },
   { name: "Kevin Schade",          club: "BRE", goals: 3, out: false },
   { name: "Yasin Ayari",           club: "BHA", goals: 3, out: false },
-  { name: "Harvey Barnes",         club: "NEW", goals: 2, out: false },
+  { name: "Harvey Barnes",         club: "NEW", goals: 3, out: false },
   { name: "Thierno Barry",         club: "EVE", goals: 6, out: false },
   { name: "Jaka Bijol",            club: "LEE", goals: 0, out: false },
   { name: "Enzo Fernandez",        club: "MCI", goals: 1, out: false },
@@ -70,7 +70,7 @@ const PLAYERS = [
   { name: "Dan Burn",              club: "NEW", goals: 0, out: false },
   { name: "Moises Caicedo",        club: "CHE", goals: 0, out: false },
   { name: "Ricardo Calafiori",     club: "ARS", goals: 1, out: false },
-  { name: "Dominic Calvert-Lewin", club: "LEE", goals: 3, out: false },
+  { name: "Dominic Calvert-Lewin", club: "LEE", goals: 4, out: false },
   { name: "Rayan Cherki",          club: "MCI", goals: 5, out: false },
   { name: "Matheus Cunha",         club: "MUN", goals: 1, out: false },
   { name: "Mikel Damsgaard",       club: "BRE", goals: 0, out: false },
@@ -101,9 +101,9 @@ const PLAYERS = [
   { name: "Wilson Isidor",         club: "SUN", goals: 1, out: false },
   { name: "Alex Iwobi",            club: "FUL", goals: 1, out: false },
   { name: "Brennan Johnson",       club: "EVE", goals: 0, out: false },
-  { name: "Justin Kluivert",       club: "BOU", goals: 1, out: false },
+  { name: "Justin Kluivert",       club: "BOU", goals: 2, out: false },
   { name: "Eli Junior Kroupi",     club: "BOU", goals: 0, out: false },
-  { name: "Jorgen Strand Larsen",  club: "CRY", goals: 1, out: false },
+  { name: "Jorgen Strand Larsen",  club: "CRY", goals: 2, out: false },
   { name: "James Maddison",        club: "TOT", goals: 1, out: false },
   { name: "Harry Maguire",         club: "MUN", goals: 0, out: false },
   { name: "Kobbie Mainoo",         club: "MUN", goals: 0, out: false },
@@ -120,7 +120,7 @@ const PLAYERS = [
   { name: "Nico O'Reilly",         club: "MCI", goals: 0, out: false },
   { name: "Martin Odegaard",       club: "ARS", goals: 3, out: false },
   { name: "Callum Hudson Odoi",    club: "NFO", goals: 0, out: false },
-  { name: "Noah Okafor",           club: "LEE", goals: 2, out: false },
+  { name: "Noah Okafor",           club: "LEE", goals: 4, out: false },
   { name: "William Osula",         club: "NEW", goals: 1, out: false },
   { name: "Dango Ouattara",        club: "BRE", goals: 1, out: false },
   { name: "Martin Palestra",       club: "CHE", goals: 0, out: false },
@@ -134,7 +134,7 @@ const PLAYERS = [
   { name: "Ismaila Sarr",          club: "CRY", goals: 0, out: false },
   { name: "Antoine Semenyo",       club: "MCI", goals: 2, out: false },
   { name: "Benjamin Sesko",        club: "MUN", goals: 1, out: false },
-  { name: "Dominic Solanke",       club: "TOT", goals: 1, out: false },
+  { name: "Dominic Solanke",       club: "TOT", goals: 2, out: false },
   { name: "Anton Stach",           club: "LEE", goals: 1, out: false },
   { name: "Dominik Szoboszlai",    club: "LIV", goals: 1, out: false },
   { name: "James Tarkowski",       club: "EVE", goals: 1, out: false },
