@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "22 November 2026 at 13:44";
+const LAST_UPDATED = "23 November 2026 at 16:46";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -108,12 +108,12 @@ const PLAYERS = [
   { name: "Harry Maguire",         club: "MUN", goals: 0, out: false },
   { name: "Kobbie Mainoo",         club: "MUN", goals: 0, out: false },
   { name: "Johan Manzambi",        club: "AVL", goals: 2, out: false },
-  { name: "Ollie McBurnie",        club: "HUL", goals: 2, out: false },
+  { name: "Ollie McBurnie",        club: "HUL", goals: 4, out: false },
   { name: "John McGinn",           club: "AVL", goals: 2, out: false },
   { name: "Mikel Merino",          club: "ARS", goals: 0, out: false },
   { name: "Kaoru Mitoma",          club: "BHA", goals: 0, out: false },
   { name: "Tarik Muharemovic",     club: "LEE", goals: 0, out: false },
-  { name: "Daniel Munoz",          club: "NFO", goals: 2, out: false },
+  { name: "Daniel Munoz",          club: "NFO", goals: 3, out: false },
   { name: "Iliman Ndiaye",         club: "MCI", goals: 0, out: false },
   { name: "Pedro Neto",            club: "CHE", goals: 3, out: false },
   { name: "Lukas Nmecha",          club: "LEE", goals: 0, out: false },
@@ -136,7 +136,7 @@ const PLAYERS = [
   { name: "Benjamin Sesko",        club: "MUN", goals: 1, out: false },
   { name: "Dominic Solanke",       club: "TOT", goals: 2, out: false },
   { name: "Anton Stach",           club: "LEE", goals: 1, out: false },
-  { name: "Dominik Szoboszlai",    club: "LIV", goals: 1, out: false },
+  { name: "Dominik Szoboszlai",    club: "LIV", goals: 2, out: false },
   { name: "James Tarkowski",       club: "EVE", goals: 1, out: false },
   { name: "Marcus Tavernier",      club: "BOU", goals: 5, out: false },
   { name: "Youri Tielemans",       club: "MUN", goals: 1, out: false },
@@ -147,7 +147,7 @@ const PLAYERS = [
   { name: "Morgan Gibbs White",    club: "NFO", goals: 1, out: false },
   { name: "Callum Wilson",         club: "BRE", goals: 0, out: false },
   { name: "Harry Wilson",          club: "LEE", goals: 0, out: false },
-  { name: "Florian Wirtz",         club: "LIV", goals: 1, out: false },
+  { name: "Florian Wirtz",         club: "LIV", goals: 2, out: false },
   { name: "Martin Zubimendi",      club: "ARS", goals: 0, out: false },
 ];
 
