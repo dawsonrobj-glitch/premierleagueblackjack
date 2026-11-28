@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "23 November 2026 at 16:46";
+const LAST_UPDATED = "28 November 2026 at 14:43";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -144,7 +144,7 @@ const PLAYERS = [
   { name: "Christos Tzolis",       club: "ARS", goals: 0, out: false },
   { name: "Micky Van de Ven",      club: "TOT", goals: 0, out: false },
   { name: "Luka Vuskovic",         club: "TOT", goals: 1, out: false },
-  { name: "Morgan Gibbs White",    club: "NFO", goals: 1, out: false },
+  { name: "Morgan Gibbs White",    club: "NFO", goals: 3, out: false },
   { name: "Callum Wilson",         club: "BRE", goals: 0, out: false },
   { name: "Harry Wilson",          club: "LEE", goals: 0, out: false },
   { name: "Florian Wirtz",         club: "LIV", goals: 2, out: false },
