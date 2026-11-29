@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "28 November 2026 at 14:43";
+const LAST_UPDATED = "29 November 2026 at 14:43";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -58,9 +58,9 @@ const PLAYERS = [
   { name: "Ethan Ampadu",          club: "LEE", goals: 0, out: false },
   { name: "Elliott Anderson",      club: "MCI", goals: 1, out: false },
   { name: "Taiwo Awoniyi",         club: "COV", goals: 2, out: false },
-  { name: "Kevin Schade",          club: "BRE", goals: 3, out: false },
+  { name: "Kevin Schade",          club: "BRE", goals: 4, out: false },
   { name: "Yasin Ayari",           club: "BHA", goals: 3, out: false },
-  { name: "Harvey Barnes",         club: "NEW", goals: 3, out: false },
+  { name: "Harvey Barnes",         club: "NEW", goals: 4, out: false },
   { name: "Thierno Barry",         club: "EVE", goals: 6, out: false },
   { name: "Jaka Bijol",            club: "LEE", goals: 0, out: false },
   { name: "Enzo Fernandez",        club: "MCI", goals: 1, out: false },
@@ -70,7 +70,7 @@ const PLAYERS = [
   { name: "Dan Burn",              club: "NEW", goals: 0, out: false },
   { name: "Moises Caicedo",        club: "CHE", goals: 0, out: false },
   { name: "Ricardo Calafiori",     club: "ARS", goals: 1, out: false },
-  { name: "Dominic Calvert-Lewin", club: "LEE", goals: 4, out: false },
+  { name: "Dominic Calvert-Lewin", club: "LEE", goals: 5, out: false },
   { name: "Rayan Cherki",          club: "MCI", goals: 5, out: false },
   { name: "Matheus Cunha",         club: "MUN", goals: 1, out: false },
   { name: "Mikel Damsgaard",       club: "BRE", goals: 0, out: false },
@@ -136,16 +136,16 @@ const PLAYERS = [
   { name: "Benjamin Sesko",        club: "MUN", goals: 1, out: false },
   { name: "Dominic Solanke",       club: "TOT", goals: 2, out: false },
   { name: "Anton Stach",           club: "LEE", goals: 1, out: false },
-  { name: "Dominik Szoboszlai",    club: "LIV", goals: 2, out: false },
+  { name: "Dominik Szoboszlai",    club: "LIV", goals: 3, out: false },
   { name: "James Tarkowski",       club: "EVE", goals: 1, out: false },
-  { name: "Marcus Tavernier",      club: "BOU", goals: 5, out: false },
+  { name: "Marcus Tavernier",      club: "BOU", goals: 6, out: false },
   { name: "Youri Tielemans",       club: "MUN", goals: 1, out: false },
   { name: "Sandro Tonali",         club: "TOT", goals: 0, out: false },
   { name: "Christos Tzolis",       club: "ARS", goals: 0, out: false },
   { name: "Micky Van de Ven",      club: "TOT", goals: 0, out: false },
   { name: "Luka Vuskovic",         club: "TOT", goals: 1, out: false },
   { name: "Morgan Gibbs White",    club: "NFO", goals: 3, out: false },
-  { name: "Callum Wilson",         club: "BRE", goals: 0, out: false },
+  { name: "Callum Wilson",         club: "BRE", goals: 2, out: false },
   { name: "Harry Wilson",          club: "LEE", goals: 0, out: false },
   { name: "Florian Wirtz",         club: "LIV", goals: 2, out: false },
   { name: "Martin Zubimendi",      club: "ARS", goals: 0, out: false },
