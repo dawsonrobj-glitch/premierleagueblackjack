@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "3 December 2026 at 05:51";
+const LAST_UPDATED = "5 December 2026 at 14:52";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -68,7 +68,7 @@ const PLAYERS = [
   { name: "Brian Brobbey",         club: "SUN", goals: 3, out: false },
   { name: "Emi Buendia",           club: "AVL", goals: 1, out: false },
   { name: "Dan Burn",              club: "NEW", goals: 0, out: false },
-  { name: "Moises Caicedo",        club: "CHE", goals: 0, out: false },
+  { name: "Moises Caicedo",        club: "CHE", goals: 1, out: false },
   { name: "Ricardo Calafiori",     club: "ARS", goals: 1, out: false },
   { name: "Dominic Calvert-Lewin", club: "LEE", goals: 5, out: false },
   { name: "Rayan Cherki",          club: "MCI", goals: 5, out: false },
