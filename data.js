@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "5 December 2026 at 14:52";
+const LAST_UPDATED = "6 December 2026 at 14:50";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -61,7 +61,7 @@ const PLAYERS = [
   { name: "Kevin Schade",          club: "BRE", goals: 4, out: false },
   { name: "Yasin Ayari",           club: "BHA", goals: 3, out: false },
   { name: "Harvey Barnes",         club: "NEW", goals: 6, out: false },
-  { name: "Thierno Barry",         club: "EVE", goals: 6, out: false },
+  { name: "Thierno Barry",         club: "EVE", goals: 7, out: false },
   { name: "Jaka Bijol",            club: "LEE", goals: 0, out: false },
   { name: "Enzo Fernandez",        club: "MCI", goals: 3, out: false },
   { name: "Jayden Bogle",          club: "LEE", goals: 2, out: false },
@@ -70,9 +70,9 @@ const PLAYERS = [
   { name: "Dan Burn",              club: "NEW", goals: 0, out: false },
   { name: "Moises Caicedo",        club: "CHE", goals: 1, out: false },
   { name: "Ricardo Calafiori",     club: "ARS", goals: 1, out: false },
-  { name: "Dominic Calvert-Lewin", club: "LEE", goals: 5, out: false },
+  { name: "Dominic Calvert-Lewin", club: "LEE", goals: 7, out: false },
   { name: "Rayan Cherki",          club: "MCI", goals: 5, out: false },
-  { name: "Matheus Cunha",         club: "MUN", goals: 1, out: false },
+  { name: "Matheus Cunha",         club: "MUN", goals: 3, out: false },
   { name: "Mikel Damsgaard",       club: "BRE", goals: 0, out: false },
   { name: "Kiernan Dewsbury-Hall", club: "EVE", goals: 3, out: false },
   { name: "Amad Diallo",           club: "MUN", goals: 0, out: false },
@@ -82,7 +82,7 @@ const PLAYERS = [
   { name: "Lewis Dunk",            club: "BHA", goals: 1, out: false },
   { name: "Anthony Elanga",        club: "NEW", goals: 2, out: false },
   { name: "Enzo Le Fee",           club: "SUN", goals: 3, out: false },
-  { name: "Bruno Fernandes",       club: "MUN", goals: 4, out: false },
+  { name: "Bruno Fernandes",       club: "MUN", goals: 5, out: false },
   { name: "Mateus Fernandes",      club: "TOT", goals: 0, out: false },
   { name: "Phil Foden",            club: "MCI", goals: 1, out: false },
   { name: "Gabriel",               club: "ARS", goals: 1, out: false },
