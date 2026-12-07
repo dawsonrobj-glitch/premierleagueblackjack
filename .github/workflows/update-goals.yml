@@ -4,7 +4,7 @@ name: Update PL Goals
 # from the Actions tab in GitHub if you ever want an instant refresh.
 on:
   schedule:
-    - cron: '0 6 * * *'   # 06:00 UTC every day
+    - cron: '0 6 * * 2'   # 06:00 UTC every Tuesday
   workflow_dispatch: {}
 
 permissions:
