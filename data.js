@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "6 December 2026 at 14:50";
+const LAST_UPDATED = "8 December 2026 at 17:21";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -74,7 +74,7 @@ const PLAYERS = [
   { name: "Rayan Cherki",          club: "MCI", goals: 5, out: false },
   { name: "Matheus Cunha",         club: "MUN", goals: 3, out: false },
   { name: "Mikel Damsgaard",       club: "BRE", goals: 0, out: false },
-  { name: "Kiernan Dewsbury-Hall", club: "EVE", goals: 3, out: false },
+  { name: "Kiernan Dewsbury-Hall", club: "EVE", goals: 4, out: false },
   { name: "Amad Diallo",           club: "MUN", goals: 0, out: false },
   { name: "Virgil Van Dijk",       club: "LIV", goals: 0, out: false },
   { name: "Jeremy Doku",           club: "MCI", goals: 1, out: false },
@@ -85,7 +85,7 @@ const PLAYERS = [
   { name: "Bruno Fernandes",       club: "MUN", goals: 5, out: false },
   { name: "Mateus Fernandes",      club: "TOT", goals: 0, out: false },
   { name: "Phil Foden",            club: "MCI", goals: 1, out: false },
-  { name: "Gabriel",               club: "ARS", goals: 1, out: false },
+  { name: "Gabriel",               club: "ARS", goals: 2, out: false },
   { name: "Cody Gakpo",            club: "LIV", goals: 1, out: false },
   { name: "Alejandro Garnacho",    club: "AVL", goals: 1, out: false },
   { name: "Joe Gelhardt",          club: "HUL", goals: 1, out: false },
