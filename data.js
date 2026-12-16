@@ -24,7 +24,7 @@
 // ============================================================
 
 const CAP = 21;
-const LAST_UPDATED = "8 December 2026 at 17:21";
+const LAST_UPDATED = "16 December 2026 at 01:42";
 
 // Club colours — primary hex used for the badge + accent bar.
 // Add or edit clubs here; the 3-letter code is what players reference.
@@ -93,12 +93,12 @@ const PLAYERS = [
   { name: "Ryan Gravenberch",      club: "LIV", goals: 0, out: false },
   { name: "Archie Gray",           club: "TOT", goals: 1, out: false },
   { name: "Marc Guehi",            club: "MCI", goals: 1, out: false },
-  { name: "Bruno Guimaraes",       club: "ARS", goals: 2, out: false },
+  { name: "Bruno Guimaraes",       club: "ARS", goals: 3, out: false },
   { name: "Josko Gvardiol",        club: "MCI", goals: 1, out: false },
-  { name: "Kai Havertz",           club: "ARS", goals: 4, out: false },
+  { name: "Kai Havertz",           club: "ARS", goals: 5, out: false },
   { name: "Jack Hinshelwood",      club: "BHA", goals: 3, out: false },
   { name: "Alexander Isak",        club: "LIV", goals: 7, out: false },
-  { name: "Wilson Isidor",         club: "SUN", goals: 2, out: false },
+  { name: "Wilson Isidor",         club: "SUN", goals: 3, out: false },
   { name: "Alex Iwobi",            club: "FUL", goals: 1, out: false },
   { name: "Brennan Johnson",       club: "EVE", goals: 0, out: false },
   { name: "Justin Kluivert",       club: "BOU", goals: 3, out: false },
@@ -107,18 +107,18 @@ const PLAYERS = [
   { name: "James Maddison",        club: "TOT", goals: 3, out: false },
   { name: "Harry Maguire",         club: "MUN", goals: 0, out: false },
   { name: "Kobbie Mainoo",         club: "MUN", goals: 0, out: false },
-  { name: "Johan Manzambi",        club: "AVL", goals: 2, out: false },
-  { name: "Ollie McBurnie",        club: "HUL", goals: 6, out: false },
+  { name: "Johan Manzambi",        club: "AVL", goals: 3, out: false },
+  { name: "Ollie McBurnie",        club: "HUL", goals: 7, out: false },
   { name: "John McGinn",           club: "AVL", goals: 2, out: false },
   { name: "Mikel Merino",          club: "ARS", goals: 0, out: false },
   { name: "Kaoru Mitoma",          club: "BHA", goals: 0, out: false },
   { name: "Tarik Muharemovic",     club: "LEE", goals: 0, out: false },
   { name: "Daniel Munoz",          club: "NFO", goals: 3, out: false },
-  { name: "Iliman Ndiaye",         club: "MCI", goals: 0, out: false },
+  { name: "Iliman Ndiaye",         club: "MCI", goals: 1, out: false },
   { name: "Pedro Neto",            club: "CHE", goals: 3, out: false },
   { name: "Lukas Nmecha",          club: "LEE", goals: 0, out: false },
   { name: "Nico O'Reilly",         club: "MCI", goals: 0, out: false },
-  { name: "Martin Odegaard",       club: "ARS", goals: 3, out: false },
+  { name: "Martin Odegaard",       club: "ARS", goals: 5, out: false },
   { name: "Callum Hudson Odoi",    club: "NFO", goals: 0, out: false },
   { name: "Noah Okafor",           club: "LEE", goals: 4, out: false },
   { name: "William Osula",         club: "NEW", goals: 1, out: false },
@@ -128,7 +128,7 @@ const PLAYERS = [
   { name: "Pedro Porro",           club: "TOT", goals: 0, out: false },
   { name: "Rayan",                 club: "BOU", goals: 1, out: false },
   { name: "Declan Rice",           club: "ARS", goals: 0, out: false },
-  { name: "Morgan Rogers",         club: "CHE", goals: 5, out: false },
+  { name: "Morgan Rogers",         club: "CHE", goals: 6, out: false },
   { name: "Georginio Rutter",      club: "BHA", goals: 0, out: false },
   { name: "Bukayo Saka",           club: "ARS", goals: 3, out: false },
   { name: "Ismaila Sarr",          club: "CRY", goals: 0, out: false },
